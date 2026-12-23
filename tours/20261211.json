@@ -1,5 +1,5 @@
 {
-  "name": "Site Visit (206 cfs)",
+  "name": "Site Visit (206cfs)",
   "sites": [
     {
       "site_id": "img_20261211_114004_00_419",
@@ -115,5 +115,5 @@
   ],
   "forward_label": "",
   "backward_label": "",
-  "field_visit_date": "2026-12-23"
+  "field_visit_date": "2026-12-11"
 }
