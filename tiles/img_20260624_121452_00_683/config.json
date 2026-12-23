@@ -46,5 +46,6 @@
   "overlays": [],
   "heading_confirmed": true,
   "alt_checked": true,
-  "alt": 97.97
+  "alt": 97.97,
+  "assets_base": "https://photos.spsseg.xyz/wria10/spcpreserve/tiles/img_20260624_121452_00_683/"
 }
