@@ -1,0 +1,119 @@
+{
+  "name": "Site Visit (206 cfs)",
+  "sites": [
+    {
+      "site_id": "img_20261211_114004_00_419",
+      "display_name": "Stop 1",
+      "lat": 47.13522956755638,
+      "lng": -122.12110562162371,
+      "alt": 112.52
+    },
+    {
+      "site_id": "img_20261211_114041_00_420",
+      "display_name": "Stop 2",
+      "lat": 47.135352555555556,
+      "lng": -122.12115191667183,
+      "alt": 112.62
+    },
+    {
+      "site_id": "img_20261211_114206_00_421",
+      "display_name": "Stop 3",
+      "lat": 47.135805031254456,
+      "lng": -122.12083331249947,
+      "alt": 114.9
+    },
+    {
+      "site_id": "img_20261211_114300_00_422",
+      "display_name": "Stop 4",
+      "lat": 47.13601014,
+      "lng": -122.1207954,
+      "alt": 110.85
+    },
+    {
+      "site_id": "img_20261211_114336_00_423",
+      "display_name": "Stop 5",
+      "lat": 47.13627118180824,
+      "lng": -122.12044809091084,
+      "alt": 111.27
+    },
+    {
+      "site_id": "img_20261211_114434_00_424",
+      "display_name": "Stop 6",
+      "lat": 47.136585400028025,
+      "lng": -122.11997480001848,
+      "alt": 111.06
+    },
+    {
+      "site_id": "img_20261211_114833_00_429",
+      "display_name": "Stop 7",
+      "lat": 47.13676846153846,
+      "lng": -122.11999846153846,
+      "alt": 113.88
+    },
+    {
+      "site_id": "img_20261211_114952_00_430",
+      "display_name": "Stop 8",
+      "lat": 47.13688786668568,
+      "lng": -122.1203288,
+      "alt": 112.84
+    },
+    {
+      "site_id": "img_20261211_114748_00_428",
+      "display_name": "Stop 9",
+      "lat": 47.13650225,
+      "lng": -122.1195235,
+      "alt": 113.75
+    },
+    {
+      "site_id": "img_20261211_114534_00_425",
+      "display_name": "Stop 10",
+      "lat": 47.136412090911705,
+      "lng": -122.11936445455251,
+      "alt": 113.88
+    },
+    {
+      "site_id": "img_20261211_114716_00_427",
+      "display_name": "Stop 11",
+      "lat": 47.136486,
+      "lng": -122.11920539999687,
+      "alt": 112.4
+    },
+    {
+      "site_id": "img_20261211_114621_00_426",
+      "display_name": "Stop 12",
+      "lat": 47.13637803846101,
+      "lng": -122.11881530770313,
+      "alt": 114.0
+    },
+    {
+      "site_id": "img_20261211_142536_00_431",
+      "display_name": "Stop 13",
+      "lat": 47.13894858,
+      "lng": -122.11564623,
+      "alt": 114.49
+    }
+  ],
+  "basemap_type": "xyz_tile",
+  "basemap_url": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
+  "overlays": [
+    {
+      "label": "Ortho (6/24/2026)",
+      "url": "https://data.spsseg.xyz/wria10/spc_rm_2_5_5_2/spcpreserve_20260624_rm32_52_ortho_transformationtest_2026_06_24/tiles/{z}/{x}/{y}.webp",
+      "opacity": 1.0,
+      "default_on": true,
+      "type": "tile",
+      "max_zoom": 21
+    },
+    {
+      "label": "Ortho (10/11/2024)",
+      "url": "https://tiles.arcgis.com/tiles/buuvDFFARQiOEbVZ/arcgis/rest/services/SPC_Drone_10112024_LowFlow_mosaic7_tif/MapServer/tile/{z}/{y}/{x}",
+      "opacity": 1.0,
+      "default_on": false,
+      "type": "tile",
+      "max_zoom": 21
+    }
+  ],
+  "forward_label": "",
+  "backward_label": "",
+  "field_visit_date": "2026-12-23"
+}

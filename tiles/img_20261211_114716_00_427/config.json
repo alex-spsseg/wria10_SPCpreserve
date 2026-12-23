@@ -1,0 +1,62 @@
+{
+  "mode": "single",
+  "format": "raw",
+  "yaw_1": -2.355788124195584,
+  "pitch_1": -0.012783693402194984,
+  "yaw_2": 0.0,
+  "pitch_2": 0.0,
+  "lat": 47.136486,
+  "lng": -122.11920539999687,
+  "label_1": "IMG_20261211_114716_00_427 (2026/12/11)",
+  "label_2": "",
+  "autorotate": false,
+  "hotspots_1": [
+    {
+      "yaw": 0.23173670064348967,
+      "pitch": 0.0,
+      "title": "Stop 10 \u00b7 48 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20261211_114534_00_425",
+      "link_icon": "ground"
+    },
+    {
+      "yaw": 0.9059823106674346,
+      "pitch": 0.0,
+      "title": "Stop 9 \u00b7 79 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20261211_114748_00_428",
+      "link_icon": "ground"
+    },
+    {
+      "yaw": 4.359008921164177,
+      "pitch": 0.0,
+      "title": "Stop 12 \u00b7 105 ft",
+      "text": "",
+      "link": "",
+      "category": "link",
+      "pin_style": "label_hover",
+      "target": "img_20261211_114621_00_426",
+      "link_icon": "ground"
+    }
+  ],
+  "hotspots_2": [],
+  "levels_1": [],
+  "levels_2": [],
+  "pin_style": "dot",
+  "basemap_type": "esri_tile_sp",
+  "basemap_url": "https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}",
+  "mobile_1": 5000,
+  "mobile_2": 0,
+  "heading_offset": 222.38579344872483,
+  "overlays": [],
+  "assets_base": "https://photos.spsseg.xyz/wria10/spcpreserve/tiles/img_20261211_114716_00_427/",
+  "alt_checked": true,
+  "alt": 112.4,
+  "heading_confirmed": true
+}
